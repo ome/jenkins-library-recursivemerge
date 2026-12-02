@@ -80,8 +80,8 @@ def call(Map pipelineParams) {
     popd
     python3.11 -m venv build/venv
     . build/venv/bin/activate
-    python3.11 -m pip install -U pip
-    python3.11 -m pip install ${sccPackage}
+    python -m pip install --upgrade pip certifi
+    python -m pip install ${sccPackage}
     """
 
     sh """
